@@ -3,7 +3,7 @@ from urllib.parse import urlsplit
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from tab_views.data_models import StatblockCreature
+from .data_models import StatblockCreature
 
 MAX_MESSAGE_LENGTH = 1000
 MAX_NOTE_LENGTH = 100_000

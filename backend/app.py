@@ -32,9 +32,8 @@ from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 from werkzeug.security import check_password_hash
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-
-load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(PROJECT_ROOT / ".env")
 
 from app_support import bestiary
 from app_support.mongo_timing import MongoTimingListener, configure_mongo_logging
@@ -44,7 +43,7 @@ from app_support.models import (
     LoginRequest, MessageRequest, NoteRequest, NoteUpdate, PrivateMessage,
     Snapshot, SocketAuth,
 )
-from tab_views.statblock_renderer import render_creature
+from app_support.statblock_renderer import render_creature
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 USERS_FILE = DATA_DIR / "users.json"
@@ -54,13 +53,16 @@ SNAPSHOT_FILE = DATA_DIR / "mongo-snapshot.json"
 KEY_FILE = DATA_DIR / "jwt.key"
 state_lock = threading.RLock()
 connections = {}
-MONGODB_DATABASE = os.environ.get("EXPERIMENT_MONGODB_DATABASE", "game_helper_dev").strip()
+MONGODB_DATABASE = os.environ.get(
+    "MONGODB_DATABASE",
+    os.environ.get("EXPERIMENT_MONGODB_DATABASE", "game_helper_dev"),
+).strip()
 MONGODB_URI = os.environ.get("MONGODB_URI", "").strip()
 configure_mongo_logging()
 if not MONGODB_URI:
     raise RuntimeError("MONGODB_URI is not configured.")
 if not MONGODB_DATABASE:
-    raise RuntimeError("EXPERIMENT_MONGODB_DATABASE must not be empty.")
+    raise RuntimeError("MONGODB_DATABASE must not be empty.")
 mongo_client = MongoClient(
     MONGODB_URI,
     serverSelectionTimeoutMS=10_000,
@@ -146,7 +148,7 @@ def load_database():
     )
     if any(collection.estimated_document_count() for collection in collections):
         raise RuntimeError(
-            f"{MONGODB_DATABASE} contains experiment data but no migration marker; refusing to overwrite it."
+            f"{MONGODB_DATABASE} contains unmarked application data; refusing to overwrite it."
         )
 
     documents = {

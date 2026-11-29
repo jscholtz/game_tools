@@ -8,8 +8,8 @@ from app_support.models import MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Create or update a local chat user.")
-    parser.add_argument("username", help="Username for the experiment")
+    parser = argparse.ArgumentParser(description="Create or update an application user.")
+    parser.add_argument("username", help="Username for the application")
     parser.add_argument("--role", choices=("dm", "player"), help="Role for a new or existing user")
     args = parser.parse_args()
     username = args.username.strip()

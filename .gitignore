@@ -9,9 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
-# Local Streamlit credentials
-.streamlit/secrets.toml
 .env
+/.streamlit/secrets.toml
 
-# Local experiment credentials, signing key, and chat data
-experiments/backend/data/
+# Local backend credentials, signing key, and data
+backend/data/

@@ -4,7 +4,7 @@ import time
 
 from pymongo.monitoring import CommandListener
 
-LOGGER = logging.getLogger("experiment.mongodb")
+LOGGER = logging.getLogger("backend.mongodb")
 LOGGER.setLevel(logging.INFO)
 
 READ_COMMANDS = {"aggregate", "count", "distinct", "find", "getMore", "listCollections"}

@@ -1,4 +1,4 @@
-"""Read-only access to the Streamlit application's bestiary collections."""
+"""Read-only access to the shared bestiary collections."""
 
 import os
 import threading
@@ -6,8 +6,8 @@ import threading
 from pymongo import MongoClient
 
 from app_support.mongo_timing import MongoTimingListener
-from tab_views.data_models import BestiaryEntry, CustomCreature, StandardCreature
-from tab_views.statblock_renderer.standard import adapt_standard_creature
+from .data_models import BestiaryEntry, CustomCreature, StandardCreature
+from .statblock_renderer.standard import adapt_standard_creature
 
 INDEX_FIELDS = {
     "_id": 0, "slug": 1, "name": 1, "type": 1, "size": 1,

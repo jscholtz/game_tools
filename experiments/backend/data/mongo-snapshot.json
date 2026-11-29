@@ -1,0 +1,288 @@
+{
+  "history": [
+    {
+      "sender": "dm",
+      "recipient": "player1",
+      "text": "shslchlhc"
+    }
+  ],
+  "revoked": {
+    "ec5150c6-941f-4aea-ad6e-e6339867e4a5": 1794554601,
+    "818ca576-0c07-4646-90ec-fefba9b3d678": 1794554614,
+    "ca92faa2-b98a-42fd-a502-1c9b2b812042": 1794554653,
+    "149b1726-81d1-48c1-b4c7-cb27bd433f95": 1794555301,
+    "55a02a24-f5e5-4861-ba61-3dbc007f08a1": 1794555297,
+    "ac21be52-3cf0-4ade-846c-e216ba89c55c": 1794614856,
+    "f4feb5e2-68ce-4969-b9dc-6818b069f8bd": 1794620476,
+    "a42044a0-0558-4a53-a816-84142fdc21fe": 1794614867,
+    "3eb1a3fd-4333-4895-902d-bfe6e49dc9ff": 1794647202,
+    "8de82f99-9c6b-483f-a5d9-26d857a5848e": 1794977939,
+    "aaecfe77-5ba6-4640-91ca-5a2ce21e93c4": 1794978756
+  },
+  "users": {
+    "player1": {
+      "password_hash": "scrypt:32768:8:1$wI2fd6SRUyPaur1X$f435bad94f9956ca3d0c64ab25dd43dc43b05f923058f7757c32f02552d1e4531280fdcc288e1c704f418affdf9c367dc9c9e7148591e5ef315e6f4d1f190526",
+      "role": "player"
+    },
+    "player2": {
+      "password_hash": "scrypt:32768:8:1$OiybeHrKNCN4UeiI$8758f83fc7bf1621d61c54dc81ea9b8781ceeae5739e55aefc0baa307ff415bf1c756d1e2882f26731d4cc155c8469c00565712f2b14d1a3c46516bdf9cf5fa8",
+      "role": "player"
+    },
+    "player3": {
+      "password_hash": "scrypt:32768:8:1$iLr951BemWF0hNab$f4fd48a915cbb9016e6eabd8e93d7cc21e1c8e59b259931caedff3bac5bb9cd883714aa295803c1a0580d4b0b409928e786fdb831d0ba06f3088046833da0ce0",
+      "role": "player"
+    },
+    "player4": {
+      "password_hash": "scrypt:32768:8:1$PuNARJ1ZFgTbaKFi$6496ab1b6cb130b3ce6ac24497c41feb9dd88753be82959dc22e3e3820f749354dd0063cb567d42a2128005962c111ff5288e6ddb88960866f866a7ae0a7e87f",
+      "role": "player"
+    },
+    "dm": {
+      "password_hash": "scrypt:32768:8:1$h3PJ12ts0zfqxVGZ$5a267ebc973e31f539c02aed8ae724a22f18409c9a4ad42c82e87794e5d8910cbd66e7bebe4f9695f543767bb450e0fa09398efdd46065a2a5bb88c281d5101e",
+      "role": "dm"
+    }
+  },
+  "notes": {},
+  "board": {
+    "bfdaa36a746fb1e9428f64dcd8f7fb40": {
+      "header": "hobbit camp",
+      "content": "# Camp",
+      "visible": true,
+      "images": [
+        {
+          "name": "Hobbit_camp.jpeg",
+          "media_type": "image/jpeg",
+          "url": "https://glqttzahidjtghkxjpvc.supabase.co/storage/v1/object/public/campaign_media/experiments/board/bfdaa36a746fb1e9428f64dcd8f7fb40/b3e3bdd769ac1b6bbd5f7265612d280c.jpg"
+        }
+      ],
+      "revision": 1,
+      "updated_at": "2026-11-23T21:50:33.853638+00:00"
+    }
+  },
+  "characters": {
+    "player1": {
+      "name": "Squeak",
+      "race": "Kenku",
+      "gender": "Male",
+      "classes": [
+        {
+          "class_name": "Druid",
+          "class_url": "https://dnd5e.wikidot.com/druid",
+          "subclass_name": "Circle of the Moon ",
+          "subclass_url": "https://dnd5e.wikidot.com/druid:moon",
+          "levels": 16
+        }
+      ],
+      "armor_class": 13,
+      "max_hp": 100,
+      "initiative_bonus": 2,
+      "strength": 9,
+      "dexterity": 12,
+      "constitution": 13,
+      "intelligence": 14,
+      "wisdom": 20,
+      "charisma": 10,
+      "speed_walk": 30,
+      "speed_fly": 40,
+      "speed_swim": 0,
+      "speed_climb": 0,
+      "speed_burrow": 0,
+      "character_description": "The coolest guy ever",
+      "background": "",
+      "story": "",
+      "revision": 5
+    }
+  },
+  "initiative": {
+    "tracker": {
+      "combatants": [
+        {
+          "id": "d1c02a63-e6ce-4b8d-bd19-9245841f288b",
+          "name": "Bandit Archer",
+          "initiative": 21,
+          "current_hp": 11,
+          "max_hp": 11,
+          "visible": true,
+          "dead": false,
+          "custom_creature_id": "local:0bc0c5805e04495cc1fc9397f9e79b55"
+        },
+        {
+          "id": "ed99e29d-e371-42c1-8660-3927531ee639",
+          "name": "Gu",
+          "initiative": 20,
+          "current_hp": 10,
+          "max_hp": 10,
+          "visible": true,
+          "dead": false
+        },
+        {
+          "id": "691c28bf-03b9-452b-9aae-a5b88a28fc82",
+          "name": "Obi",
+          "initiative": 13,
+          "current_hp": 10,
+          "max_hp": 10,
+          "visible": true,
+          "dead": false
+        },
+        {
+          "id": "ba56ac70-8634-4cfc-b90d-de927e341f89",
+          "name": "Fede",
+          "initiative": 12,
+          "current_hp": 10,
+          "max_hp": 10,
+          "visible": true,
+          "dead": false
+        },
+        {
+          "id": "a2af8277-6d55-40f1-8921-160db974a8d2",
+          "name": "Bandit",
+          "initiative": 9,
+          "current_hp": 11,
+          "max_hp": 11,
+          "visible": true,
+          "dead": false,
+          "bestiary_slug": "bandit"
+        },
+        {
+          "id": "f1730332-fc53-418c-bfcc-3e6043a187bb",
+          "name": "Neal",
+          "initiative": 4,
+          "current_hp": 10,
+          "max_hp": 10,
+          "visible": true,
+          "dead": false
+        },
+        {
+          "id": "4efb4cff-8472-4156-800f-6f08246f0679",
+          "name": "Bandit Archer",
+          "initiative": 3,
+          "current_hp": 11,
+          "max_hp": 11,
+          "visible": true,
+          "dead": false,
+          "custom_creature_id": "local:0bc0c5805e04495cc1fc9397f9e79b55"
+        }
+      ],
+      "current_turn_id": "d1c02a63-e6ce-4b8d-bd19-9245841f288b"
+    },
+    "encounters": [
+      {
+        "id": "3907f9ff-b5a6-49f6-9ec0-70eca2ae0a6c",
+        "name": "Basic",
+        "tracker": {
+          "combatants": [
+            {
+              "id": "d1c02a63-e6ce-4b8d-bd19-9245841f288b",
+              "name": "Bandit Archer",
+              "initiative": 21,
+              "current_hp": 11,
+              "max_hp": 11,
+              "visible": true,
+              "dead": false,
+              "custom_creature_id": "local:0bc0c5805e04495cc1fc9397f9e79b55"
+            },
+            {
+              "id": "ed99e29d-e371-42c1-8660-3927531ee639",
+              "name": "Gu",
+              "initiative": 18,
+              "current_hp": 10,
+              "max_hp": 10,
+              "visible": true,
+              "dead": false
+            },
+            {
+              "id": "691c28bf-03b9-452b-9aae-a5b88a28fc82",
+              "name": "Obi",
+              "initiative": 13,
+              "current_hp": 10,
+              "max_hp": 10,
+              "visible": true,
+              "dead": false
+            },
+            {
+              "id": "ba56ac70-8634-4cfc-b90d-de927e341f89",
+              "name": "Fede",
+              "initiative": 12,
+              "current_hp": 10,
+              "max_hp": 10,
+              "visible": true,
+              "dead": true
+            },
+            {
+              "id": "f1730332-fc53-418c-bfcc-3e6043a187bb",
+              "name": "Neal",
+              "initiative": 9,
+              "current_hp": 10,
+              "max_hp": 10,
+              "visible": true,
+              "dead": false
+            },
+            {
+              "id": "a2af8277-6d55-40f1-8921-160db974a8d2",
+              "name": "Bandit",
+              "initiative": 9,
+              "current_hp": 11,
+              "max_hp": 11,
+              "visible": true,
+              "dead": false,
+              "bestiary_slug": "bandit"
+            },
+            {
+              "id": "4efb4cff-8472-4156-800f-6f08246f0679",
+              "name": "Bandit Archer",
+              "initiative": 3,
+              "current_hp": 11,
+              "max_hp": 11,
+              "visible": true,
+              "dead": false,
+              "custom_creature_id": "local:0bc0c5805e04495cc1fc9397f9e79b55"
+            }
+          ],
+          "current_turn_id": "d1c02a63-e6ce-4b8d-bd19-9245841f288b"
+        }
+      }
+    ],
+    "revision": 138
+  },
+  "chat_read": {
+    "player1": 0,
+    "player2": 0,
+    "player3": 0,
+    "player4": 0,
+    "dm": 0
+  },
+  "custom_creatures": {
+    "local:0bc0c5805e04495cc1fc9397f9e79b55": {
+      "name": "Bandit Archer",
+      "type": "Humanoid",
+      "size": "Medium",
+      "alignment": "any non-lawful alignment",
+      "challenge_rating": "1/8",
+      "armor_class": "12 (leather armor)",
+      "hit_points": 11,
+      "hit_dice": "2d8",
+      "speed": "30 ft.",
+      "strength": 10,
+      "dexterity": 14,
+      "constitution": 10,
+      "intelligence": 10,
+      "wisdom": 10,
+      "charisma": 10,
+      "saving_throws": "",
+      "skills": "",
+      "damage_vulnerabilities": "",
+      "damage_resistances": "",
+      "damage_immunities": "",
+      "condition_immunities": "",
+      "senses": "passive Perception 10",
+      "languages": "any one language (usually Common)",
+      "traits": "",
+      "actions": "Scimitar. Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.\n\nShort Bow. Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "bonus_actions": "",
+      "reactions": "",
+      "legendary_actions": "",
+      "lair_actions": "",
+      "notes": "**Bandits** rove in gangs and are sometimes led by thugs, veterans, or spellcasters. Not all bandits are evil. Oppression, drought, disease, or famine can often drive otherwise honest folk to a life of banditry. \n**Pirates** are bandits of the high seas. They might be freebooters interested only in treasure and murder, or they might be privateers sanctioned by the crown to attack and plunder an enemy nation's vessels.",
+      "revision": 2
+    }
+  }
+}
